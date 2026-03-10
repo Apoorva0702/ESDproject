@@ -1,0 +1,233 @@
+.view-root {
+    padding: 40px;
+    background: #f0f9ff;
+    /* soft powder blue */
+    min-height: 100vh;
+    font-family: "Inter", sans-serif;
+}
+
+.view-page {
+    width: 100%;
+    padding: 20px 40px;
+    position: relative;
+}
+
+/* Title */
+.view-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e40af;
+    margin-bottom: 25px;
+
+}
+
+/* Search + Back Row */
+.search-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.search-box input {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    width: 280px;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 6px rgba(59, 130, 246, 0.3);
+}
+
+/* Back button */
+.back-btn {
+    padding: 8px 16px;
+    background: #dbeafe;
+    color: #1e40af;
+    border-radius: 8px;
+    border: 2px solid #3b82f6;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.back-btn:hover {
+    background: #bfdbfe;
+}
+
+/* Card Layout */
+.offer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 25px;
+}
+
+/* Card */
+.offer-card {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    border-left: 6px solid #3b82f6;
+    /* blue accent */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.offer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Company Name */
+.offer-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e40af;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Edit Button */
+.edit-btn {
+    background: #60a5fa;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    padding: 5px 12px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.edit-btn:hover {
+    background: #3b82f6;
+}
+
+/* Info rows */
+
+
+.offer-info p {
+    margin: 4px 0;
+    color: #475569;
+    font-size: 14px;
+}
+
+/* Bold labels */
+.offer-info span {
+    font-weight: 600;
+    color: #334155;
+}
+
+/* Page Container */
+.view-offers-page {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Title */
+.title {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: #0369a1;
+    /* blue */
+}
+
+/* Top Bar */
+.top-bar {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+    /* center + spacing */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Search Box */
+.search-input {
+    width: 250px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Toggle Buttons */
+.layout-toggle {
+    display: flex;
+    gap: 10px;
+}
+
+.toggle-btn {
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid #0369a1;
+    background: white;
+    color: #0369a1;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.2s ease;
+}
+
+.toggle-btn.active,
+.toggle-btn:hover {
+    background: #0369a1;
+    color: white;
+}
+
+/* Grid Layout */
+.offer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 25px;
+    padding: 10px 20px;
+}
+
+/* List Layout */
+.offer-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px 20px;
+}
+
+/* Offer Card */
+.offer-card {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    transition: 0.2s ease;
+}
+
+.offer-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.top-right-toggle {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    display: flex;
+    gap: 10px;
+}
+
+.error-msg {
+    color: #b30000;
+    background: #ffe6e6;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 10px;
+    text-align: center;
+    font-weight: 600;
+}

@@ -1,0 +1,126 @@
+.login-wrap {
+    display: flex;
+    min-height: 100vh;
+    background: #eef6ff;
+}
+
+/* LEFT PANEL */
+.left-panel {
+    width: 420px;
+    padding: 50px 40px;
+    background: #eef6ff;
+    /* powder blue */
+    border-right: 1px solid #d4e4f7;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+}
+
+
+.left-panel h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #0b3558;
+}
+
+.muted {
+    color: #4f6f8a;
+    margin-bottom: 30px;
+}
+
+/* GOOGLE LOGIN BUTTON */
+.role-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    border-radius: 12px;
+    border: 1px solid #c7daee;
+    background: #ffffff;
+    cursor: pointer;
+    transition: 0.2s ease;
+    width: 100%;
+    font-size: 16px;
+}
+
+.role-btn:hover {
+    background: #f0f7ff;
+    border-color: #9bc2ef;
+}
+
+.role-left {
+    font-size: 22px;
+    margin-right: 12px;
+}
+
+.role-text {
+    flex: 1;
+    text-align: left;
+}
+
+.role-arrow {
+    font-size: 18px;
+    color: #4073c6;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    flex: 1;
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Background image */
+    background-image: url('/campus.jpg');
+    background-size: cover;
+    /* fill the area */
+    background-position: center;
+    /* center nicely */
+    background-repeat: no-repeat;
+    background-color: #dff0ff;
+    /* fallback color */
+
+    /* Optional overlay for readability */
+    position: relative;
+}
+
+.right-panel::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background: rgba(255, 255, 255, 0.6);
+    /* light fade */
+    backdrop-filter: blur(2px);
+    /* soft blur */
+}
+
+.welcome {
+    position: relative;
+    z-index: 2;
+    /* keep logo/text above blur */
+    text-align: center;
+}
+
+.logo {
+    width: 180px;
+    margin-bottom: 20px;
+}
+
+.campus {
+    width: 75%;
+    max-width: 550px;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.roles-list {
+    margin-top: 10px;
+}
