@@ -1,0 +1,186 @@
+/* Root styling */
+.dash-root {
+    min-height: 100vh;
+    background: #f0f9ff;
+    /* soft powder blue */
+    font-family: 'Inter', sans-serif;
+}
+
+/* Top bar */
+.dash-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: #ffffff;
+    border-bottom: 1px solid #bfdbfe;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Branding */
+.brand {
+    font-size: 24px;
+    font-weight: 700;
+    color: #3b82f6;
+    /* vintage blue text */
+}
+
+/* Top-right nav buttons */
+.nav-buttons {
+    display: flex;
+    gap: 16px;
+    /* spacing between buttons */
+}
+
+/* Common button style */
+.nav-btn {
+    padding: 8px 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    background: #dbeafe;
+    color: #1e40af;
+    transition: all 0.2s;
+}
+
+.nav-btn:hover {
+    background: #bfdbfe;
+}
+
+/* Add Offer button (highlighted) */
+.add-btn {
+    background: #60a5fa;
+    color: white;
+}
+
+.add-btn:hover {
+    background: #3b82f6;
+}
+
+/* Logout button */
+.logout-btn {
+    background: #1e3a8a;
+    color: white;
+}
+
+.logout-btn:hover {
+    background: #1e40af;
+}
+
+/* Main content */
+.dash-main {
+    padding: 40px;
+}
+
+/* Welcome box */
+.intro-card {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+    border-left: 6px solid #3b82f6;
+}
+
+.intro-card h2 {
+    margin: 0;
+    color: #1e40af;
+}
+
+/* Tiles section */
+.tiles {
+    display: flex;
+    gap: 25px;
+}
+
+.tile {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tile:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.tile h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #1e40af;
+}
+
+.tile p {
+    color: #64748b;
+}
+
+.logout-tile {
+    border-left: 5px solid #1e3a8a;
+}
+
+.logout-tile:hover {
+    background: #eff6ff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Full page background */
+.dash-root {
+    min-height: 100vh;
+    background: url('/campus.jpg') center/cover no-repeat fixed;
+    position: relative;
+}
+
+/* Light overlay for readability */
+.dash-root::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.6);
+    /* light frost */
+    backdrop-filter: blur(4px);
+    z-index: 0;
+}
+
+/* Make all main content float above the background */
+.dash-top,
+.dash-main {
+    position: relative;
+    z-index: 2;
+}
+
+/* Top header */
+.dash-top {
+    padding: 20px 40px;
+    background: rgba(255, 255, 255, 0.8);
+    border-bottom: 1px solid #e6e8f0;
+}
+
+/* Cards & tiles already exist, just make sure they float above */
+.tile,
+.intro-card {
+    position: relative;
+    z-index: 2;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #1e40af;
+}
+
+.brand-logo {
+    height: 38px;
+    width: auto;
+    object-fit: contain;
+}

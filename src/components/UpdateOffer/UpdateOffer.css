@@ -1,0 +1,6 @@
+.update-wrap{padding:28px}
+.offer-form label{display:block;margin-bottom:12px}
+.offer-form input, .offer-form textarea, .offer-form select{width:100%;padding:10px;border-radius:8px;border:1px solid #eef4ff;margin-top:6px}
+.row{display:flex;gap:16px}
+.selectors{display:flex;gap:16px;margin-top:12px}
+.actions{margin-top:12px}
